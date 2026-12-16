@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Controle de Gastos</h1>
+    </header>
+    <section>
+        <div>
+            <p>Orçamento (R$): <input type="number" name="orc" id="txtorc" min="0" step="0.01"></p>
+            <p>Gasto (R$): <input type="number" name="gasto" id="txtgasto" min="0" step="0.01">
+            <input type="button" value="Adicionar" onclick="adicionar()"></p>
+        </div>
+        <div>
+            <select name="lista" id="sellista" size="8"></select>
+            <p><input type="button" value="Ver resumo" onclick="resumo()"></p>
+        </div>
+        <div id="res"></div>
+    </section>
+    <footer>
+        <p>&copy; JoaoPedroAPM</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
